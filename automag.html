@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoMag – Svět automobilů</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f3f5;
+      color: #222;
+    }
+
+    header {
+      background: #161616;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    header h1 { margin: 0; }
+
+    nav {
+      background: #333;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 18px;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .article {
+      background: white;
+      padding: 25px;
+      border-radius: 8px;
+      margin-bottom: 25px;
+    }
+
+    .advertisement {
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .advertisement p {
+      color: #777;
+      font-size: 12px;
+    }
+
+    .static-banner {
+      display: block;
+      width: 728px;
+      height: 90px;
+      max-width: 100%;
+      object-fit: contain;
+      margin: auto;
+    }
+
+    iframe {
+      display: block;
+      width: 300px;
+      height: 250px;
+      border: 0;
+      margin: auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #161616;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>AutoMag</h1>
+    <p>Novinky ze světa automobilů</p>
+  </header>
+
+  <nav>
+    <a href="#novinky">Novinky</a>
+    <a href="#sportovni">Sportovní auta</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+
+  <main>
+    <article class="article" id="novinky">
+      <h2>Novinky ze světa automobilů</h2>
+      <p>
+        Automobilový průmysl se neustále vyvíjí.
+        Výrobci představují nové technologie,
+        výkonnější motory a moderní design.
+      </p>
+    </article>
+
+    <div class="advertisement">
+      <p>REKLAMA</p>
+
+      <a href="https://www.mercedes-benz.cz/passengercars/models/coupe/amg-gt-2-door/overview.html?utm_source=skolni_web&amp;utm_medium=display&amp;utm_campaign=amg_gt&amp;utm_content=static_728x90"
+         target="_blank" rel="noopener noreferrer">
+        <img
+          class="static-banner"
+          src="images/banner-static.png"
+          alt="Mercedes-AMG GT – Výkon bez kompromisů">
+      </a>
+    </div>
+
+    <article class="article" id="sportovni">
+      <h2>Sportovní automobily</h2>
+      <p>
+        Sportovní automobily kombinují vysoký výkon,
+        moderní technologie a atraktivní design.
+        Jedním z příkladů je Mercedes-AMG GT.
+      </p>
+    </article>
+
+    <div class="advertisement">
+      <p>REKLAMA</p>
+      <iframe
+        src="animated-banner/index.html"
+        title="Animovaná reklama Mercedes-AMG GT">
+      </iframe>
+    </div>
+  </main>
+
+  <footer id="kontakt">
+    <p>AutoMag | Školní projekt MKT 1</p>
+  </footer>
+
+</body>
+</html>

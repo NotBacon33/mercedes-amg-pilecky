@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mercedes-AMG GT | Reklamní banner</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      width: 300px;
+      height: 250px;
+      overflow: hidden;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #101013;
+    }
+
+    .banner {
+      display: block;
+      position: relative;
+      width: 300px;
+      height: 250px;
+      overflow: hidden;
+      color: white;
+      text-decoration: none;
+
+      background: radial-gradient(
+        ellipse at 75% 65%,
+        #481014 0%,
+        #17171b 48%,
+        #08090c 100%
+      );
+
+      border: 1px solid #38383c;
+    }
+
+    .banner::before {
+      content: "";
+      position: absolute;
+      width: 280px;
+      height: 2px;
+      left: 58px;
+      top: 154px;
+
+      background: #e01a28;
+      transform: rotate(-35deg);
+      opacity: 0.8;
+      box-shadow: 0 0 18px #e01a28;
+    }
+
+    /* ZNACKA */
+
+    .brand {
+      position: absolute;
+      top: 17px;
+      left: 16px;
+
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 1.3px;
+
+      animation: fade-down 0.8s both;
+    }
+
+    /* REKLAMNI SLOGAN */
+
+    .slogan {
+      position: absolute;
+      top: 42px;
+      left: 16px;
+      right: 12px;
+
+      font-size: 21px;
+      line-height: 1.08;
+      font-style: italic;
+      font-weight: 900;
+
+      text-shadow: 0 2px 6px #000;
+
+      animation: fade-down 0.9s 0.3s both;
+    }
+
+    /* AUTOMOBIL */
+
+    .car {
+      position: absolute;
+      width: 355px;
+      height: auto;
+      left: -23px;
+      bottom: 40px;
+
+      filter: drop-shadow(0 10px 12px #0009);
+
+      animation: arrive 1.3s 0.45s both;
+    }
+
+    /* TLACITKO */
+
+    .cta {
+      position: absolute;
+      bottom: 14px;
+      left: 16px;
+      right: 16px;
+
+      padding: 10px 9px;
+      text-align: center;
+
+      background: #a6000f;
+      border: 1px solid #ff4651;
+
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+
+      box-shadow: 0 0 15px #e4192d77;
+
+      animation:
+        fade-up 0.75s 1.25s both,
+        pulse 2.4s 2s infinite;
+    }
+
+    /* ANIMACE TEXTU */
+
+    @keyframes fade-down {
+      from {
+        opacity: 0;
+        transform: translateY(-12px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ANIMACE TLACITKA PRI ZOBRAZENI */
+
+    @keyframes fade-up {
+      from {
+        opacity: 0;
+        transform: translateY(12px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* PRIJIZDEJICI AUTOMOBIL */
+
+    @keyframes arrive {
+      from {
+        opacity: 0;
+        transform: translateX(75px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    /* PULZOVANI TLACITKA */
+
+    @keyframes pulse {
+      0%, 100% {
+        background: #a6000f;
+        box-shadow: 0 0 5px #ff0000;
+        filter: brightness(1);
+      }
+
+      50% {
+        background: #ed1428;
+        box-shadow: 0 0 25px #ff253f;
+        filter: brightness(1.35);
+      }
+    }
+
+    /* PRISTUPNOST */
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <a
+    class="banner"
+    href="https://www.mercedes-benz.cz/passengercars/models/coupe/amg-gt-2-door/overview.html?utm_source=skolni_web&amp;utm_medium=display&amp;utm_campaign=amg_gt&amp;utm_content=html5_300x250"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Objevte Mercedes-AMG GT na oficiálním webu"
+  >
+
+    <div class="brand">
+      MERCEDES-AMG GT
+    </div>
+
+    <div class="slogan">
+      VÝKON BEZ<br>
+      KOMPROMISŮ.
+    </div>
+
+    <img
+      class="car"
+      src="amg-gt-car.png"
+      alt=""
+    >
+
+    <div class="cta">
+      OBJEVTE AMG GT &rarr;
+    </div>
+
+  </a>
+
+</body>
+</html>
